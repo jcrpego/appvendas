@@ -1,11 +1,12 @@
 import { createStackNavigator } from "@react-navigation/stack";
 import HomeScreen from "../../src/screens/HomeScreen";
 import LoginScreen from "../../src/screens/LoginScreen";
+import RegisterScreen from "../../src/screens/RegisterScreen";
  
 export type RootStackParamList = {
   Home: undefined;
   Login: undefined;
-  Cadastro: undefined;
+  Register: undefined;
 };
  
 const Stack = createStackNavigator<RootStackParamList>();
@@ -15,6 +16,7 @@ export default function RootStack() {
 <Stack.Navigator initialRouteName="Home" screenOptions={{ headerShown: false }}>
 <Stack.Screen name="Home" component={HomeScreen} />
 <Stack.Screen name="Login" component={LoginScreen} />
+<Stack.Screen name="Register" component={RegisterScreen} />
 </Stack.Navigator>
   );
 }
